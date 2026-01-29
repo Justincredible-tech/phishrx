@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth:*)",
+      "Bash(git init:*)",
+      "Bash(gh repo create:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitial commit: PhishRx healthcare phishing simulation engine\n\nA hyper-realistic, medical-specific social engineering simulation tool for\nsecurity awareness training. Features include:\n\n- Email, SMS, credential capture, and landing page templates\n- Healthcare-specific scenarios \\(EHR, scheduling, compliance, licensure\\)\n- Difficulty scaling \\(1-10\\) based on NIST Phish Scale guidelines\n- Psychological influence tactics \\(authority, urgency, fear, etc.\\)\n- Role-based content targeting \\(RN, LPN, Travel Nurse, Manager, Admin\\)\n- Multi-platform export \\(Gophish, Proofpoint, raw HTML, JSON\\)\n- Dynamic variable substitution with preview rendering\n\nFor authorized security awareness training use only.\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git remote add:*)",
+      "Bash(git branch:*)",
+      "Bash(git push:*)",
+      "Bash(git remote get-url:*)",
+      "Bash(gh repo view:*)"
+    ]
+  }
+}
